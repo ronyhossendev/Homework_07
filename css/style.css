@@ -1,0 +1,100 @@
+/* all Common CSS Start */
+*{
+    padding: 0;
+    margin: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ul
+ol{
+     list-style-type: none;
+}
+.container{
+    width: 700px;
+    margin: 0 auto;
+  
+}
+/* all Common CSS End */
+
+
+/* header Pat Stat  */
+.headerPat{
+    height: 100px;
+    margin: 0 auto;
+    background: rgb(0, 128, 128);
+    }
+    .menu{
+        text-align: center;
+    }
+    .menu ul li{
+        display: inline-block;
+    }
+    .menu ul li a{
+        padding: 0 30px;
+        text-transform: uppercase;
+        color: coral;
+        line-height: 90px;
+        font-family: "Oswald" sans-serif;
+        font-weight: 500;
+        transition: all linear .4s;
+        
+    }
+    .menu ul li a:hover{
+        color: rgb(255, 196, 196);
+    }
+/* header pat End  */
+
+/* Banner Pat start  */
+.bannerPat{
+    background: url(../images/1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.overly{
+    padding: 250px 0;
+    background: rgba(0, 0, 0, 0.7);
+}
+.bannerText{
+    text-align: center;
+    color: fuchsia;
+    text-transform: uppercase;
+    font-family: "Oswald" sans-serif;
+}
+.bannerText h1{
+     display: inline-block;
+     position: relative;
+    }
+    .bannerText h1::before{
+        position: absolute;
+        height: 2px;
+        width: 0px;
+        background: red;
+        content: "";
+        left: 0;
+        bottom: 0;
+         transition: .4s;
+    }
+    .bannerText h1::after{
+        position: absolute;
+        height: 2px;
+        width: 0px;
+        background: red;
+        content: "";
+        right: 0;
+        top: 0;
+        transition: .4s;
+    }
+    .bannerText h1:hover::before{
+        width: 50%;
+    }
+    .bannerText h1:hover::after{
+        width: 50%;
+    }
+    
+/* Banner Pat End  */
+
+
